@@ -10,6 +10,8 @@ from cocotb.triggers import Timer
 from golden_model import alu74181, pack_ui, pack_uio, unpack_uo
 
 
+import utils.transport
+import utils.session
 async def apply(dut, a, b, s, m, cn_n):
     dut.ui_in.value = pack_ui(a, b)
     dut.uio_in.value = pack_uio(s, m, cn_n)
